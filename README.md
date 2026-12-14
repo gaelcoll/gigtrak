@@ -4,7 +4,7 @@ A web app to search for artists, check their discography, and see where they are
 
 I built this as a side project in my free time to practice my frontend skills and create a simple, multi-language concert finder.
 
-🔗 **Live site:** [gigtrak.site.je](https://site.je)
+🔗 **Live site:** [gigtrak.site.je](https://gigtrak.site.je)
 
 ### What it does
 * **Artist search:** Look up any artist to see their bio and top albums.
